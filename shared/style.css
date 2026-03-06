@@ -1,0 +1,198 @@
+body {
+    font-family: 'press start 2p', cursive;
+    padding: 20px;
+    background-image: url(https://artwork.neocities.org/bgs/tumblr_inline_mkp3rsyRSt1qz4rgp540.gif);
+    background-repeat: repeat;
+    /* display:inline-block; */
+    justify-content: center;
+    margin: 0; 
+}
+
+
+h1 {
+    /* margin: 0 auto; */
+    text-align: center;
+    padding-top: 40px;
+    /* font-size: 30px; */
+    /* color: #fff; */
+    background: -webkit-linear-gradient(white);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ffffff7e, 0 0 10px #ffffffd3, 0 0 20px #9600e6, 0 0 40px #9600e6, 0 0 50px #9600e6, 0 0 60px #9600e6, 0 0 70px #c400e6;
+    }
+
+    to {
+        text-shadow: 0 0 20px #fff, 0 0 30px #ff4dfc, 0 0 40px #ff4dfc, 0 0 50px #ff4dfc, 0 0 60px #ff4dfc, 0 0 70px #ff4dfc, 0 0 80px #ff4dfc;
+    }
+}
+
+
+main {
+    background-size: cover;
+    width: 530px;
+    height: 500px;
+    justify-content: center;
+    padding: 50px;
+    margin: 30px auto;
+    position: relative; /*edit so buttons stay same place*/
+    padding-bottom: 90px;   
+}
+/*edit*/
+main > section{
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  right: 0;
+  margin-top: 0;           
+  text-align: center;
+}
+/*edit*/
+
+form {
+    padding-top: 100px;
+    color: rgb(145, 18, 81);
+}
+
+input[type="submit"],
+input[type="button"] {
+    margin: 35px auto;
+    display: block;
+    box-shadow: #ff4dfc 3px 3px 10px;
+    color: rgb(145, 18, 81);
+    font-family: 'press start 2p', cursive;
+    padding: 12px;
+    border-radius: 3px;
+    border-color: rgb(145, 18, 81);
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 250px;
+    height: 25px;
+
+}
+
+.msg {
+    color: rgb(12, 53, 19);
+    font-weight: bold;
+    font-size: 10px;
+}
+
+
+a {
+    font-size: 8px;
+}
+
+section {
+    text-align: center;
+    display: block;
+    margin-top: 150px;
+}
+
+.section-signup {
+    margin-top: 0;
+}
+
+
+.happy_cats {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;    
+}
+    
+
+.description {
+    font-size: 10px;
+    color: aliceblue;
+    margin: 25px auto;
+    text-align: center;
+    max-width: 800px;
+    line-height: 1.8;
+    background: linear-gradient(to bottom, #f31eb3, #cd67ec);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.home-buttons {
+    text-align: center;
+    margin-top: 40px;
+    justify-content: center;
+    
+}
+
+.two-btn {
+    display: flex;
+    justify-content: center;
+    gap: 400px;
+    margin-top: 70px;
+}
+
+#pass_strength{
+    font-size:12px;
+}
+#pass_feedback{
+    font-size:12px;
+}
+#uname_feedback{
+    font-size:12px;
+}
+
+.remaining {
+    color: rgb(145, 18, 81);
+}
+
+.cards {
+    text-align: center;
+}
+
+.img-card {
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.btn-card {
+    box-shadow: #ff4dfc 3px 3px 10px;
+    color: rgb(145, 18, 81);
+    font-family: 'press start 2p', cursive;
+    border-radius: 3px;
+    border-color: rgb(145, 18, 81);
+}
+
+
+.intro {
+    display: block;
+    justify-content: center;
+    margin: 10px auto;
+    align-items: center;
+    gap: 10px;
+}
+
+.intro-img {
+    display:block;
+    margin:0 auto;
+    width: 150px;
+    height: auto;
+    padding: 15px;
+}
+
+.signup-btn-fix{
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  right: 0;
+  margin-top: 0;           
+  text-align: center;
+}
+
+.lockable:disabled, #loginBtn:disabled {
+ opacity: 0.5;
+  cursor: not-allowed;
+  filter: blur(0.3px);
+        }
